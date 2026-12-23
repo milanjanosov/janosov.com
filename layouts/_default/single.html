@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ .Title }}: Milan Janosov</title>
-<meta name="description" content="{{ .Summary | plainify | htmlUnescape | truncate 155 }}">
+<meta name="description" content="{{ $s := .Summary | plainify | htmlUnescape }}{{ $s = trim $s " \n" }}{{ if $s }}{{ $s | truncate 155 }}{{ else }}{{ .Title }}, a map by Milan Janosov.{{ end }}">
 <link rel="stylesheet" href="/site.css">
 <link rel="canonical" href="{{ .Permalink }}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Milan Janosov">
 <meta property="og:title" content="{{ .Title }}">
-<meta property="og:description" content="{{ .Summary | plainify | htmlUnescape | truncate 155 }}">
+<meta property="og:description" content="{{ $s := .Summary | plainify | htmlUnescape }}{{ $s = trim $s " \n" }}{{ if $s }}{{ $s | truncate 155 }}{{ else }}{{ .Title }}, a map by Milan Janosov.{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:image" content="{{ with .Params.coverImg }}{{ $img := split . "." }}https://www.janosov.com/images/{{ index $img 0 }}_thumbnail.{{ index $img 1 }}{{ else }}https://www.janosov.com/assets/share.jpg{{ end }}">
 <meta name="twitter:card" content="summary_large_image">
