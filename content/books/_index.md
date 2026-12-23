@@ -1,7 +1,7 @@
 ---
-title: 'Books'
-menu: main
-weight: 5
+title: "Moved"
+layout: redirect
+target: "https://www.thenewscienceofmaps.com/books"
+_build:
+  list: never
 ---
-
-# Books

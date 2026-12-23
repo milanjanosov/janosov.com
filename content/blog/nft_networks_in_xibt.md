@@ -8,4 +8,4 @@ NFTs are on the right - the whole art world is trying to wrap its head around it
 <!--more-->
 
 
-[Read the XIBT feature](https://www.xibtmagazine.com/XIBT/XIBT-2-2021/mobile/index.html#p=45)
+Featured in XIBT magazine, issue 2/2021, page 45. The online issue is no longer available.

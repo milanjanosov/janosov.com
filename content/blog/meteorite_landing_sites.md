@@ -14,9 +14,9 @@ On the viz, I sized each dot marker, corresponding to one meteorite, based on it
 
 Additionally, I used Python and Folium to create the interactive version of this map as a html file -- which you will find in the attached notebook.
 
-Interactive version: https://www.janosov.com/DAY1.html
+The interactive version is no longer online.
 
-𝐃𝐚𝐭𝐚 𝐬𝐨𝐮𝐫𝐜𝐞: https://data.nasa.gov/Space-Science/Meteorite-Landings/gh4g-9sfh
+𝐃𝐚𝐭𝐚 𝐬𝐨𝐮𝐫𝐜𝐞: https://catalog.data.gov/dataset/meteorite-landings
 
 Data access: 2023 February 21
 

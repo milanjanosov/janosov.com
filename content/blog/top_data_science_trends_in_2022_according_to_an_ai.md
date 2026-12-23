@@ -8,4 +8,4 @@ At this time of the year, we can hear many expert opinions and predictions about
 
 <!--more-->
 
-[Read that and the rest at Behavioural and Social Sciences at Naturee](https://socialsciences.nature.com/posts/top-data-science-trends-in-2022-according-to-an-ai)
+[Read that and the rest at Behavioural and Social Sciences at Naturee](https://communities.springernature.com/posts/top-data-science-trends-in-2022-according-to-an-ai)

@@ -8,4 +8,4 @@ As the coronavirus is spreading across the globe it has also inspired a great nu
 
 <!--more-->
 
-[Read the full blogpost here](https://socialsciences.nature.com/posts/the-science-of-covid-19)
+[Read the full blogpost here](https://communities.springernature.com/posts/the-science-of-covid-19)

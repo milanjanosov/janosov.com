@@ -1,4 +1,5 @@
 ---
+aliases: ["/post/how-to-find-key-opinion-leaders-the-istandwithceu-campaign/"]
 title: "#istandwithceu"
 date: 2017-04-03T00:00:00
 coverImg: istandwithceu.png

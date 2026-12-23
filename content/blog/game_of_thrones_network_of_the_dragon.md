@@ -1,4 +1,5 @@
 ---
+aliases: ["/post/game-of-thrones-network-remastered/"]
 title: "Game of Thrones — Network of the Dragon"
 date: 2022-09-13T00:00:00
 coverImg: game_of_thrones_network_of_the_dragon.png

@@ -1,7 +1,4 @@
 ---
-title: 'Blog'
-menu: main
-weight: 5
+title: "Maps and stories"
+aliases: ["/blog-1/", "/post/140m-potential-reach-on-twitter/"]
 ---
-
-# Blog

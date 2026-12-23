@@ -1,4 +1,5 @@
 ---
+aliases: ["/the-data-book/"]
 title: "Data - Így hálóznak be az adataid"
 date: 2023-08-10T00:00:00
 coverImg: data_book.png

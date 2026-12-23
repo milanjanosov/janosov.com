@@ -9,4 +9,4 @@ What does the current research-landscape of climate change look like? What are t
 
 <!--more-->
 
-[Read the full blogpost here](https://socialsciences.nature.com/posts/66595-key-topics-of-climate-change-research)
+[Read the full blogpost here](https://communities.springernature.com/posts/key-topics-of-climate-change-research)

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Title }}: Milan Janosov</title>
+<meta name="description" content="{{ .Summary | plainify | htmlUnescape | truncate 155 }}">
+<link rel="stylesheet" href="/site.css">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Milan Janosov">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ .Summary | plainify | htmlUnescape | truncate 155 }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ with .Params.coverImg }}{{ $img := split . "." }}https://www.janosov.com/images/{{ index $img 0 }}_thumbnail.{{ index $img 1 }}{{ else }}https://www.janosov.com/assets/share.jpg{{ end }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+</head>
+<body>
+<header class="bar"><div class="in">
+ <a class="brand" href="/">Milan Janosov</a>
+ <nav aria-label="Main"><ul><li><a href="/about/">About</a></li><li><a href="/speaking/">Speaking</a></li><li><a href="/press/">Press</a></li><li><a href="/contact/">Contact</a></li><li class="mwork"><a href="/contact/#projects">Work with me</a></li></ul><button class="menu" type="button" aria-expanded="false">Menu</button></nav>
+ <a class="btn primary" href="/contact/#projects">Work with me</a>
+</div></header>
+<main class="wrap page post">
+<p class="minor"><a href="/blog/">Maps and stories</a>{{ if not .Date.IsZero }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ end }}</p>
+<h1>{{ .Title }}</h1>
+{{ with .Params.coverImg }}{{ $img := split . "." }}<a href="/images/{{ index $img 0 }}_full.{{ index $img 1 }}"><img class="cover" src="/images/{{ index $img 0 }}_full.{{ index $img 1 }}" alt="{{ $.Title }}"></a>{{ end }}
+<div class="prose">
+{{ .Content }}
+</div>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="sites"><span class="here">Milan Janosov</span><a href="https://www.thenewscienceofmaps.com">The New Science of Maps</a><a href="https://www.geospatialdataconsulting.com">Geospatial Data Consulting</a><a href="https://urbanmonitor.eu">Urban Construction Monitor</a></div>
+  <div class="fine"><a href="mailto:milan@janosov.com">milan@janosov.com</a> · <a href="/privacy/">Privacy</a> · <a href="/blog/">Archive</a> · © 2026 Milan Janosov</div>
+ </div>
+</footer>
+<script>{const n=document.querySelector('nav[aria-label=Main]'),b=n&&n.querySelector('.menu');if(b){b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}})}}</script>
+</body>
+</html>

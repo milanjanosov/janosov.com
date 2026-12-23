@@ -1,11 +1,10 @@
 baseURL = 'https://www.janosov.com/'
 languageCode = 'en-us'
-title = 'Milan Janosov, PhD'
+title = 'Milan Janosov'
 theme = 'hyde'
 
 [Params]
-description = "Milan Janosov, PhD - Network scientist, data science researcher"
-lead = ['Geospatial AI Consultant & Educator', 'The New Science of Maps']
+description = "Cities are complex systems. I make them simple to see."
 copyright = ' '
 
 [markup]

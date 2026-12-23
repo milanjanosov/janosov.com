@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Milan Janosov</title>
+<meta name="description" content="Start a project with Milan Janosov, invite him to speak, or ask for an interview. Form and email: milan@janosov.com.">
+<link rel="stylesheet" href="/site.css">
+<link rel="canonical" href="https://www.janosov.com/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Milan Janosov">
+<meta property="og:title" content="Contact Milan Janosov">
+<meta property="og:description" content="Start a project with Milan Janosov, invite him to speak, or ask for an interview. Form and email: milan@janosov.com.">
+<meta property="og:url" content="https://www.janosov.com/contact/">
+<meta property="og:image" content="https://www.janosov.com/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+</head>
+<body>
+<header class="bar"><div class="in">
+ <a class="brand" href="/">Milan Janosov</a>
+ <nav aria-label="Main"><ul><li><a href="/about/">About</a></li><li><a href="/speaking/">Speaking</a></li><li><a href="/press/">Press</a></li><li><a href="/contact/" aria-current=page>Contact</a></li><li class="mwork"><a href="/contact/#projects">Work with me</a></li></ul><button class="menu" type="button" aria-expanded="false">Menu</button></nav>
+ <a class="btn primary" href="/contact/#projects">Work with me</a>
+</div></header>
+<main class="wrap page">
+<div class="phead"><h1>Contact</h1><p class="lead">The fastest way to reach me. Pick a reason so your message goes to the right place.</p></div>
+<section style="padding-top:40px">
+<div class="reasons">
+ <a href="#projects" id="projects"><b>Projects</b>For companies and cities: network analysis, spatial data, maps and data visualization. Tell me what you need.</a>
+ <a href="#speaking" id="speaking"><b>Speaking</b>Conferences, company events, workshops. Include the date, city and audience.</a>
+ <a href="#media" id="media"><b>Media</b>Interviews, comments, podcasts. Include your deadline.</a>
+ <a href="#other" id="other"><b>Other</b>Anything else.</a>
+</div>
+<form class="inq" id="inq" action="https://formspree.io/f/mknaezko" method="POST" novalidate>
+ <label>Reason<select id="f-reason" name="reason" required><option selected>Projects</option><option>Speaking</option><option>Media</option><option>Other</option></select></label>
+ <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
+ <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+ <label>Organisation <span class="small">optional</span><input id="f-org" name="organisation" autocomplete="organization"></label>
+ <label id="f-eventwrap">Event date and city <span class="small">for talks</span><input id="f-event" name="event"></label>
+ <label>Message<textarea id="f-msg" name="message" required></textarea></label>
+ <p class="small" style="margin:0">I use your details only to answer you. See <a href="/privacy/">Privacy</a>.</p>
+ <p style="margin:0"><button class="btn primary" type="submit">Send</button></p>
+ <p class="note-box" id="f-status" role="status" hidden></p>
+</form>
+<p style="margin:40px 0 8px">Or write directly:</p>
+<a class="bigmail" href="mailto:milan@janosov.com">milan@janosov.com</a>
+<p class="minor" style="margin-top:24px">Newsletter subscription or billing? Manage it on <a href="https://substack.com/account">Substack</a>.</p>
+</section>
+<script>{document.querySelectorAll('.reasons a').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();history.replaceState(null,'','#'+a.id);const m={speaking:'Speaking',media:'Media',projects:'Projects',other:'Other'};const r=document.getElementById('f-reason');r.value=m[a.id];r.dispatchEvent(new Event('change'));document.getElementById('f-name').focus()}))}</script>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="sites"><span class="here">Milan Janosov</span><a href="https://www.thenewscienceofmaps.com">The New Science of Maps</a><a href="https://www.geospatialdataconsulting.com">Geospatial Data Consulting</a><a href="https://urbanmonitor.eu">Urban Construction Monitor</a></div>
+  <div class="fine"><a href="mailto:milan@janosov.com">milan@janosov.com</a> · <a href="/privacy/">Privacy</a> · <a href="/blog/">Archive</a> · © 2026 Milan Janosov</div>
+ </div>
+</footer>
+<script>{const n=document.querySelector('nav[aria-label=Main]'),b=n&&n.querySelector('.menu');if(b){b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}})}}</script><script>{const f=document.getElementById('inq');if(f){const r=document.getElementById('f-reason'),w=document.getElementById('f-eventwrap'),s=document.getElementById('f-status');const t=()=>{w.hidden=r.value!=='Speaking'};r.addEventListener('change',t);const h=location.hash.slice(1);const m={speaking:'Speaking',media:'Media',projects:'Projects',other:'Other'};if(m[h]){r.value=m[h];t()}t();f.addEventListener('submit',e=>{e.preventDefault();if(!f.checkValidity()){s.hidden=false;s.textContent='Please fill in your name, a valid email and a message.';f.reportValidity();return}s.hidden=false;s.textContent='Sending...';const d=f.querySelector('button[type=submit]');d.disabled=true;fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(x=>{if(!x.ok)throw 0;f.reset();t();s.textContent='Thank you. Your message is on its way to me.'}).catch(()=>{s.textContent='Something went wrong. Please write to milan@janosov.com instead.'}).finally(()=>{d.disabled=false})})}}</script>
+</body>
+</html>
