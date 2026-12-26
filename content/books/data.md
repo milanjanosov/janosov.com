@@ -16,7 +16,7 @@ Az adatalapú algoritmusok és hálózatok a háttérben digitális létünk meg
 
 Olykor bonyolult és komplex jelenségek a tudomány és a pop-kult határán egyensúlyozva közérthetővé tehetők. Ehhez azonban sorra kell venni, mit is jelent az adat a mindennapjainkban, hogyan fest a hálózatok anatómiája, miként állnak össze a hálózatok.
 
-A megszokott ismeretterjesztő könyvektől eltérően Janosov Milán első kötetében arra vállalkozott, hogy meghökkentő kérdésfelvetéssekkel és megközelítésekkel közelebb hozza hozzánk azt a tudományt, amely behálózza az életünket. Az adatok és a hálózatok szinte mindenütt jelen vannak, de lehetnek szórakoztatóak is, sőt számos korábban ismeretlen utat nyithatnak meg előttünk.
+A megszokott ismeretterjesztő könyvektől eltérően Janosov Milán első kötetében arra vállalkozott, hogy meghökkentő kérdésfelvetésekkel és megközelítésekkel közelebb hozza hozzánk azt a tudományt, amely behálózza az életünket. Az adatok és a hálózatok szinte mindenütt jelen vannak, de lehetnek szórakoztatóak is, sőt számos korábban ismeretlen utat nyithatnak meg előttünk.
 
 [Vásárlás](http://openbooks.hu/termek/data)
 
