@@ -4,7 +4,7 @@ date: 2020-10-19T00:00:00
 coverImg: the_urban_formulaexploring_cities_as_networks.png
 ---
 
-Read about our start-up story: Datapolis, the new business engaged in data-driven urban planning and location intelligence focusing on combining a wide scale of locational data to answer business questions and help to design more livable and sustainable cities.
+Read about our start-up story: Datapolis, the new business engaged in data-driven urban planning, focusing on combining a wide range of location data to answer business questions and help to design more livable and sustainable cities.
 
 <!--more-->
 

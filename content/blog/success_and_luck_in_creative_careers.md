@@ -19,4 +19,4 @@ Featured in
 
 - [New Scientist](https://www.newscientist.com/article/2217628-around-half-of-your-chances-of-career-success-comes-down-to-sheer-luck/)
 
-- [The Times](https://thetimes.com.au/world/13371-8-surprising-things-data-science-has-revealed-about-us-over-the-past-decade)
+- [The Conversation](https://theconversation.com/how-we-communicate-what-we-value-even-who-we-are-8-surprising-things-data-science-has-revealed-about-us-over-the-past-decade-176891)
